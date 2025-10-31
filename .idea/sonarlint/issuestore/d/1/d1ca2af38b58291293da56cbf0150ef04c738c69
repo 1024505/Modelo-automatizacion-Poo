@@ -1,0 +1,11 @@
+
+L	java:S106'"+Replace this use of System.out by a logger.(ˆì®áùÿÿÿÿ8œ†á£3
+L	java:S106("+Replace this use of System.out by a logger.(­˜˜ğÿÿÿÿÿ8†á£3
+G	java:S106)"+Replace this use of System.out by a logger.(æ¦Ø÷8Ÿ†á£3
+L	java:S106*"+Replace this use of System.out by a logger.(—«ìùÿÿÿÿ8¢†á£3
+{
+java:S2142C"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾8¼†á£3
+G	java:S106D"+Replace this use of System.out by a logger.(û–Ã…8Â†á£3
+{
+java:S2142U"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾8Ã†á£3
+L	java:S106V"+Replace this use of System.out by a logger.(°šËŸøÿÿÿÿ8È†á£3

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Registro de usuario" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-10-31T21:52:20" hostname="SQABOG-SQA4118" time="43.312">
+  <properties/>
+  <testcase name="Registro de usuario exitoso" classname="Registro de usuario" time="43.312"/>
+  <system-out><![CDATA[? Correo ingresado: gener.at.or@gmail.com
+? Formulario completado exitosamente
+  - Nombre: Joselito
+  - Apellido: estupiñan
+  - Teléfono: 3.202155581E9
+]]></system-out>
+  <system-err><![CDATA[oct. 31, 2025 4:52:34 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+ADVERTENCIA: Unable to find CDP implementation matching 141
+oct. 31, 2025 4:52:34 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+ADVERTENCIA: Unable to find version of CDP to use for 141.0.7390.123. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+]]></system-err>
+</testsuite>

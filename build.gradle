@@ -1,0 +1,66 @@
+plugins {
+    id 'java'
+    id 'net.serenity-bdd.serenity-gradle-plugin' version '3.2.0'
+}
+
+group 'com.alkomprar'
+version '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+dependencies {
+
+        // Serenity BDD
+        implementation 'net.serenity-bdd:serenity-core:3.9.8'
+        implementation 'net.serenity-bdd:serenity-cucumber:3.9.8'
+        implementation 'net.serenity-bdd:serenity-junit:3.9.8'
+        implementation 'net.serenity-bdd:serenity-screenplay:3.9.8'
+        implementation 'net.serenity-bdd:serenity-screenplay-webdriver:3.9.8'
+
+        // Cucumber
+        implementation 'io.cucumber:cucumber-java:7.11.2'
+        implementation 'io.cucumber:cucumber-junit:7.11.2'
+
+        // JUnit 4
+        testImplementation 'junit:junit:4.13.2'
+
+        // Apache POI
+        implementation 'org.apache.poi:poi:5.2.3'
+        implementation 'org.apache.poi:poi-ooxml:5.2.3'
+
+        // Selenium + WebDriver Manager (AGREGAR ESTO)
+        implementation 'org.seleniumhq.selenium:selenium-java:4.15.0'
+        implementation 'io.github.bonigarcia:webdrivermanager:5.6.3'
+
+}
+
+test {
+    useJUnit()
+    systemProperty "cucumber.filter.tags", System.getProperty("cucumber.filter.tags")
+    testLogging {
+        showStandardStreams = true
+        events "passed", "skipped", "failed"
+        exceptionFormat "full"
+    }
+}
+
+defaultTasks 'clean', 'test', 'aggregate'
+
+compileJava.options.encoding = "UTF-8"
+compileTestJava.options.encoding = "UTF-8"
+
+serenity {
+    requirementsBaseDir = project.rootDir
+    requirementsDir = 'src/test/resources/features'
+    reports = ['single-page-html']
+}
+
+gradle.startParameter.continueOnFailure = true
+test.finalizedBy(aggregate)
